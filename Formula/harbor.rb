@@ -2,8 +2,8 @@
 class Harbor < Formula
   desc "Portfolio, program and project management in the terminal"
   homepage "https://harborppm.com/ai"
-  url "https://registry.npmjs.org/@harborppm/cli/-/cli-0.133.0.tgz"
-  sha256 "fa000d6f7c20bc553d5fddc6608079ac7e4d9d6af978b3d1965d10ba32f79cf8"
+  url "https://registry.npmjs.org/@harborppm/cli/-/cli-0.134.0.tgz"
+  sha256 "b8664c8d109dae839091f6742da66648f1c7a4c2980c725fa90ca9d52ab97e98"
   license "MIT"
 
   depends_on "node"
